@@ -1,3 +1,4 @@
+export type AdapterType = 'zil' | 'rvn' | 'eth'; // перечислить нужные типы
 import {
   AddressCreateResult,
   AddressKeyPair,
@@ -43,7 +44,6 @@ export class XxxCoinService extends BaseCoinService {
       }
 
       return new this.mainNodeAdapter(
-        this.network,
         name,
         url,
         opts.confirmationLimit,
